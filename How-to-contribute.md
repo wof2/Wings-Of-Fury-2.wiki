@@ -9,7 +9,7 @@ Here's what you need if you want to contribute:
 5. Install [InnoSetup](http://www.jrsoftware.org/isdl.php) for packaging the installer (tested with v5.5.5 unicode). Best pick the QuickStart Pack which includes the Editor.
 6. Start InnoSetup and open Setup projects\InnoSetup\wof.iss
 7. Build the installer with InnoSetup. 
-8. Test! If you are satisfied with your contribution submit a pull request for review. All reasonable mods and expansions will be posted to [www.wingsoffury2.com](https://www.wingsoffury2.com)
+8. Test! If you are satisfied with your contribution submit a pull request for review. All reasonable mods and expansions will be posted to [www.wingsoffury2.com](http://www.wingsoffury2.com)
 
 That's it!
 
